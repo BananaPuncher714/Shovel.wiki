@@ -14,17 +14,18 @@ explosive:
 
 # Bases
 ## StandardBullet:
-This works well with just about any projectile
+The standard bullet that shoots in straight lines. This works well with just about any projectile
 ```YAML
 speed: [the speed of the projectile] - values over 4.5 may not appear to shoot in the right direction, this is a minecraft bug and cannot be fixed.  
 ```
 ## BouncingBullet:
-This may NOT work with Fireball type projectiles!
+Bouncing bullets?! What is this!?! This may NOT work with Fireball type projectiles!
 ```YAML
 max-bounces: [amount of bounces] - Each bullet will bounce this amount of times until dying. This may not work so well with explosions.  
 bounce-reduction: [a percentage] - Specifies how high the projectile will bounce back after hitting something. .5 is half as high, and 2 is twice as high.  
 ```
 ## HomingBullet:
+What you've always dreamed of... 360 no scoping like a pro.
 ```YAML
 speed: [the speed of the projectile] - values over 4.5 may not appear to shoot in the right direction, this is a minecraft bug and cannot be fixed.
 homing:
