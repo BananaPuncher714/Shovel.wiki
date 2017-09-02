@@ -11,4 +11,4 @@ The files inside the GunBase folder go into the plugins/Shovel/data/GunBase/ fol
 ### For YAML Configuration Nerds:
 [How to create an instance of a mod-base](https://github.com/BananaPuncher714/Shovel/wiki/The-list-of-modules)
 ### For Awesome Developers wanting to make cool things(Nukes and potatoes).
-Unfortunately, BananaPuncher714 is NOT a legion of androids, so you will have to wait until he writes the proper documentation... Or, if you think your IQ can handle it, you can go read his [source code](https://github.com/BananaPuncher714/Shovel/tree/master/src) to try and get a head start.
+Unfortunately, BananaPuncher714 is NOT a legion of androids, so you will have to wait until he writes the proper documentation... Or, if you think your IQ can handle it, you can go read his [source code](https://github.com/BananaPuncher714/Shovel/tree/master/src) to try and get a head start(*WARNING!* Contents may be slightly obfuscated!).
