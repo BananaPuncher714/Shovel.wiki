@@ -5,6 +5,7 @@ This is the list of required settings that an instance needs to have to be loade
 ```YAML
 identifier: [A name] - This is the name that other modules and Shovel will reference this as
 base-name: [The super base] - This is the name of the base(NOT MODULE) that this instance is a copy of.
+```
 
 ## The modules
 ### Default Modules:
