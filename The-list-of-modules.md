@@ -7,7 +7,7 @@ identifier: [A name] - This is the name that other modules and Shovel will refer
 base-name: [The super base] - This is the name of the base(NOT MODULE) that this instance is a copy of.
 ```
 
-## The modules
+## The Modules
 ### Default Modules:
 - [BulletBase](https://github.com/BananaPuncher714/Shovel/wiki/BulletBase)
 - [GunBase](https://github.com/BananaPuncher714/Shovel/wiki/GunBase)
